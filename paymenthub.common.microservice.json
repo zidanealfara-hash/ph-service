@@ -1,10 +1,8 @@
 {
   "ConnectionStrings": {
-    //"PaymentHubDbMsSqlDbContext": "Data Source=.;Initial Catalog=DbPaymentHub; User ID=sa;Password=p455word!;",
     "PaymentHubDbMsSqlDbContext": "Data Source=10.28.224.153;Initial Catalog=DbPaymentHubServiceBNC; User ID=praweda;Password=p455word!;Encrypt=False;TrustServerCertificate=True;",
     "PaymentHubDbMySqlDbContext": "Server=10.28.224.81; User ID=root; Password=P@ssw0rd; Database=DbPaymentHub;",
     "PaymentHubDBPostgreDbContext": "Host=172.29.130.20;Database=DbPaymentHubAlfa;Username=postgres;Password=development@128;Timeout=0;MaxPoolSize=90;SearchPath=public;",
-    // "PaymentHubDBPostgreDbContext": "Host=localhost;Database=DbPaymentHubAlfaPhils;Username=postgres;Password=qwerty123;Timeout=0;MaxPoolSize=90;SearchPath=public;",
     "PaymentHubDBOracleDbContext": "Data Source=(DESCRIPTION=(ADDRESS=(PROTOCOL=TCP)(HOST=10.28.224.153)(PORT=1521))(CONNECT_DATA=(SID=ORCL)));User Id=DbPaymentHubAlfa;Password=Interface2012;"
   },
   "Jwt": {
