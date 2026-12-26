@@ -10,12 +10,12 @@
     "Issuer": "JWTAuthenticationServer",
     "Audience": "JWTServicePostmanClient",
     "Subject": "JWTServiceAccessToken",
-    "TokenMinutesExpired": "10",     // minutes   
-    "IdleMinutesExpired": "15",     // minutes  -- idealnya idle ini harus lebih besar menitnya daripada token
-    "TokenRefreshExpiryTime": 1     // days      
+    "TokenMinutesExpired": "10",
+    "IdleMinutesExpired": "15",
+    "TokenRefreshExpiryTime": 1
   },
   "ApplicationConfig": {
-    "DBEngine": "postgre", // mssql|mysql|postgre|oracle
+    "DBEngine": "postgre",
     "Task": {
       "IsUserSessionLoginBackgroundService": false
     },
